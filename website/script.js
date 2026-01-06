@@ -1,10 +1,9 @@
 const projects = [
     // BEGINNER (Days 1-30) - Updated to match your actual Day XX folders
-
-    { day: 1, title: "Animated Landing Page", folder: "Day 02", level: "Beginner" },
-    { day: 2, title: "Advanced To-Do List", folder: "Day 03", level: "Beginner" },
-    { day: 3, title: "Weather Forecast App", folder: "Day 04", level: "Beginner" },
-    { day: 4, title: "Jewellery-company landing page", folder: "Day 04", level: "Beginner" },
+    { day: 1, title: "Personal Portfolio", folder: "Day 01", level: "Beginner" },
+    { day: 2, title: "Responsive Landing Page", folder: "Day 02", level: "Beginner" },
+    { day: 3, title: "To-Do List", folder: "Day 03", level: "Beginner" },
+    { day: 4, title: "Weather App", folder: "Day 04", level: "Beginner" },
     { day: 5, title: "Random Image Generator", folder: "Day 05", level: "Beginner" },
     { day: 6, title: "New Year Countdown", folder: "Day 06", level: "Beginner" },
     { day: 7, title: "Stylish Animated loginpage", folder: "Day 07", level: "Beginner" },
